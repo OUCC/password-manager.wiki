@@ -2,7 +2,7 @@ Welcome to the GUIApp_TeamDev2021 wiki!
 
 # I/Oのドキュメント
 
-https://oucc.github.io/GUIApp_TeamDev2021/document/html/ \
+https://oucc.github.io/GUIApp_TeamDev2021/html/ \
 私(KowerKoint)がPushしたら勝手に反映されるはずです。Crypto++で作ってたのにOpenSSLに変えたとかSQLite使って書いてるのにSiv3DのほうのDB使いそうとか内部的な変更点はあるかもしれませんが表面上の使い勝手は変更ないようにしたいです。
 
 # Visual Studio2019向けのOpenSSL導入指南(開発者向け)
